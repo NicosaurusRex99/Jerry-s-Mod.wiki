@@ -1,1 +1,1 @@
-To use the inter-dimensional teleport command run "/tp <dimensionID>" or alternatively "/TP <dimensionID>"
+To use the inter-dimensional teleport command run "/tp [dimensionID]" or alternatively "/TP [dimensionID]"
