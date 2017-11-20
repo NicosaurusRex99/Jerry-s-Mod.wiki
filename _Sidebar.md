@@ -12,4 +12,4 @@
 - [Slime Ore](Slime-Ore)
 
 # Misc
-- [Inter Dimensional teleportation command]()
+- [Inter Dimensional teleportation command](Inter-Dimensional-teleportation-command)
