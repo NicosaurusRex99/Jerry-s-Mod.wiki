@@ -1,1 +1,1 @@
-To use the inter-dimensional teleport command type the following command `/dtp [dimensionID]" or alternatively "/DTP [dimensionID]`
+To use the inter-dimensional teleport command type the following command `/dtp [dimensionID]`
