@@ -1,0 +1,2 @@
+There are three base items in this mod, the slime shard which is smelted from the slime ore. The slime gem which is craftable by surrounding a slime shard in diamond blocks. Finally the Jerry gem which is craftable by surrounding a diamond block in slime gems!
+https://imgur.com/a/FTx5P
