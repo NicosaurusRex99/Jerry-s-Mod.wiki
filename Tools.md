@@ -1,2 +1,1 @@
-These are extremely strong tools.
-https://imgur.com/a/B8CYf
+The tools you may craft with the new minerals are extremely powerful.
