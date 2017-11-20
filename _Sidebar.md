@@ -9,7 +9,7 @@
 - [Tools](Tools)
 - [Olive Trees](Olive-Trees)
 - [Slime Dimension](Slime-Dimension)
-- []()
+- [Slime Ore](Slime-Ore)
 
 # Misc
 - [Inter Dimensional teleportation command]()
