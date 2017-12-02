@@ -8,6 +8,7 @@
 - [Captain of Light and Slime Tamer](Captain-of-Light-and-Slime-Tamer)
 - [Tools](Tools)
 - [Olive Trees](Olive-Trees)
+- [Recipes](Recipes)
 - [Slime Dimension](Slime-Dimension)
 - [Slime Ore](Slime-Ore)
 
